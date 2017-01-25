@@ -4,11 +4,11 @@ This will be an iteration around the existing [3dPrinterV1](https://github.com/o
 As the base of the new iteration i'll be using the new [UlticampyV3](https://github.com/campy/UlticampyV3)designs and make changes according to the needs.
 
 ***
-Repository:
+### Repository:
    -> Forked the UlticampyV3 repository and will start to organize it and change it along the way
 
 ***
-Printer case:
+### Printer case:
    -> Needs to be more stable and durable. 
    MDF although damn cheap and easy to find and lasercut, is not durable in the long run and it bends/breaks with humidity and use, nothing you should have around for a precision tool
 
