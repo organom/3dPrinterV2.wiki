@@ -1,1 +1,1 @@
-Welcome to the 3dPrinterV2 wiki!
+This wiki will work more in a diary style to record progress and decisions over the time
