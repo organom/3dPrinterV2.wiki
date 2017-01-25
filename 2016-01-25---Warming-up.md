@@ -1,7 +1,7 @@
 So, I'm officially starting the new iteration of the 3dPrinter, lets hope this time I can make it fully working ;)
 
 This will be an iteration around the existing [3dPrinterV1](https://github.com/organom/3dPrinterV1) so most of the materials will be reused. I'll focus mainly on making a new case for the printer, fix the super bended printbed base, and use the new printhead design. 
-As the base of the new iteration i'll be using the new [UlticampyV3](https://github.com/campy/UlticampyV3)designs and make changes according to the needs.
+As the base for the new iteration i'll be using the new [UlticampyV3](https://github.com/campy/UlticampyV3)designs and make changes according to the needs.
 
 ***
 ### Repository
