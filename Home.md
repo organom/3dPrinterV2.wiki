@@ -1,1 +1,1 @@
-This wiki will work more in a diary style to record progress and decisions overtime
+This wiki will work in a diary style to record progress and decisions overtime
